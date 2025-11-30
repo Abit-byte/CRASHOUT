@@ -21,7 +21,7 @@ J'ai créé une console de jeu qui s'appelle **CRASHOUT** inspirée de **NINTEND
 - Autodesk Fusion
 
 ### Les bibliothèques utilisés :
-- Adafruit ILI9341 Arduino Library
+- [Adafruit ILI9341 Arduino Library](https://github.com/rdagger/micropython-ili9341?tab=readme-ov-file)
 - SD card
 - xlgcd font
 
