@@ -5,8 +5,8 @@ J'ai créé une console de jeu qui s'appelle **CRASHOUT** inspirée de **NINTEND
 
 ### Les composants utilisés :
 - [Raspberry Pi PICO WH](https://www.raspberrypi.com/products/raspberry-pi-pico/)
-- [Adafruit 2.8" et 3.2" Couleur TFT écran-tactile (avec le socket carte SD)](https://learn.adafruit.com/adafruit-2-8-and-3-2-color-tft-touchscreen-breakout-v2)
-- Carte SD
+- [Adafruit ILI9341 2.8" et 3.2" Couleur TFT écran-tactile (avec le socket carte SD)](https://learn.adafruit.com/adafruit-2-8-and-3-2-color-tft-touchscreen-breakout-v2)
+- La carte SD
 - Les grands boutons poussoirs
 - Les perf-boards
 
@@ -19,6 +19,11 @@ J'ai créé une console de jeu qui s'appelle **CRASHOUT** inspirée de **NINTEND
 - Adobe Illustrator
 - Processing
 - Autodesk Fusion
+
+### Les bibliothèques utilisés :
+- Adafruit ILI9341 Arduino Library
+- SD card
+- xlgcd font
 
 ---
 
