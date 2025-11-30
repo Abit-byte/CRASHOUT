@@ -55,4 +55,4 @@ J'ai créé une console de jeu qui s'appelle **CRASHOUT** inspirée de **NINTEND
 
 | Après la soudure  | L'interface | Jeu de Serpent  | Flappy-Bird |
 | :-----------: | :-----------: | :-----------: | :-----------: |
-| ![apres_la_soudure](photos-of-final-result\apres_la_soudure.jpg)  | ![l'interface](photos-of-final-result\l'interface.jpg)  | ![jeu_de_serpent](photos-of-final-result\jeu_de_serpent.jpg)  | ![flappy_bird](photos-of-final-result\flappy_bird.jpg)  |
+| ![apres_la_soudure](photos-of-final-result/apres_la_soudure.jpg)  | ![l'interface](photos-of-final-result/l'interface.jpg)  | ![jeu_de_serpent](photos-of-final-result/jeu_de_serpent.jpg)  | ![flappy_bird](photos-of-final-result/flappy_bird.jpg)  |
